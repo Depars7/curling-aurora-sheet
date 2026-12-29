@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurora Sheet — Curling Under Northern Lights</title>
+<link rel="stylesheet" href="css/rink.css">
+</head>
+<body>
+<div id="arena">
+  <header id="scoreboard" aria-label="Match scoreboard"></header>
+  <main id="sheet-wrap">
+    <canvas id="sheet" width="1280" height="548" aria-label="Curling sheet, seen from above"></canvas>
+    <div id="overlay"></div>
+  </main>
+  <footer id="control-deck" aria-label="Shot controls"></footer>
+</div>
+<script src="js/game-state.js"></script>
+<script src="js/physics-stone.js"></script>
+<script src="js/sweeping-brush.js"></script>
+<script src="js/ice-sheet-renderer.js"></script>
+<script src="js/scoreboard.js"></script>
+<script src="js/ai-skip.js"></script>
+<script src="js/sound-synth.js"></script>
+<script src="js/input-delivery.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
